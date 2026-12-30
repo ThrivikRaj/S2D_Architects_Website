@@ -384,7 +384,69 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 05. EXPERTISE */}
+      {/* 05B. OUR ARCHITECTS */}
+      <section id="architects" className="bg-surface-elevated py-section-sm md:py-section-lg border-t border-outline/60">
+        <div className="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin">
+          <div className="grid grid-cols-12 gap-gutter-xl items-end mb-section-sm">
+            <div className="col-span-12 md:col-span-7">
+              <h2
+                className="font-display text-display-lg-mobile md:text-display-lg text-on-surface-elevated"
+                data-reveal="mask"
+              >
+                <span className="m-mask">
+                  <span className="m-mask-in">Our Architects</span>
+                </span>
+              </h2>
+            </div>
+            <div className="col-span-12 md:col-span-5">
+              <p className="font-body text-body-md text-on-surface-muted max-w-prose" data-reveal="up" style={sd(140)}>
+                Every architect in the S2D studio—guiding each commission from concept to built reality.
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-12 gap-x-gutter-xl gap-y-section-sm" style={step(80)}>
+            {ARCHITECTS.map((person, i) => (
+              <article
+                key={person.slot}
+                className="col-span-12 md:col-span-4 group m-card"
+                data-reveal="up"
+                style={st(i % 3)}
+              >
+                <Photo
+                  slot={person.slot}
+                  alt={person.name}
+                  wrapClassName="overflow-hidden rounded-none bg-warm-stone/20 mb-gutter-md"
+                  className={`w-full aspect-[3/4] ${PHOTO_HOVER}`}
+                />
+                <div className="border-t border-outline pt-gutter-md flex flex-col gap-gutter-xs">
+                  <div className="flex items-center gap-gutter-sm">
+                    <span className="font-label text-label-mono text-on-surface-muted m-idx">{person.no}</span>
+                    <h3
+                      className="font-title text-title-lg text-on-surface-elevated outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      data-reveal="up"
+                      style={sd(160)}
+                    >
+                      {person.name}
+                    </h3>
+                  </div>
+                  <p
+                    className="font-label text-label-mono uppercase text-on-surface-muted outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                    data-reveal="up"
+                    style={sd(220)}
+                  >
+                    {person.role}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+
+
+      {/* 06. EXPERTISE */}
       <section id="expertise" className="bg-surface-dark text-on-surface-dark py-section-sm md:py-section-lg">
         <div className="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin">
           <div className="grid grid-cols-12 gap-gutter-xl items-end mb-section-sm">
@@ -473,66 +535,6 @@ export default function HomePage() {
                 <h3 className="font-title text-title-lg text-on-surface">{item.title}</h3>
                 <p className="font-body text-body-md text-on-surface-muted text-pretty">{item.copy}</p>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 06B. OUR ARCHITECTS */}
-      <section id="architects" className="bg-surface-elevated py-section-sm md:py-section-lg border-t border-outline/60">
-        <div className="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin">
-          <div className="grid grid-cols-12 gap-gutter-xl items-end mb-section-sm">
-            <div className="col-span-12 md:col-span-7">
-              <h2
-                className="font-display text-display-lg-mobile md:text-display-lg text-on-surface-elevated"
-                data-reveal="mask"
-              >
-                <span className="m-mask">
-                  <span className="m-mask-in">Our Architects</span>
-                </span>
-              </h2>
-            </div>
-            <div className="col-span-12 md:col-span-5">
-              <p className="font-body text-body-md text-on-surface-muted max-w-prose" data-reveal="up" style={sd(140)}>
-                Every architect in the S2D studio—guiding each commission from concept to built reality.
-              </p>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-12 gap-x-gutter-xl gap-y-section-sm" style={step(80)}>
-            {ARCHITECTS.map((person, i) => (
-              <article
-                key={person.slot}
-                className="col-span-12 md:col-span-4 group m-card"
-                data-reveal="up"
-                style={st(i % 3)}
-              >
-                <Photo
-                  slot={person.slot}
-                  alt={person.name}
-                  wrapClassName="overflow-hidden rounded-none bg-warm-stone/20 mb-gutter-md"
-                  className={`w-full aspect-[3/4] ${PHOTO_HOVER}`}
-                />
-                <div className="border-t border-outline pt-gutter-md flex flex-col gap-gutter-xs">
-                  <div className="flex items-center gap-gutter-sm">
-                    <span className="font-label text-label-mono text-on-surface-muted m-idx">{person.no}</span>
-                    <h3
-                      className="font-title text-title-lg text-on-surface-elevated outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                      data-reveal="up"
-                      style={sd(160)}
-                    >
-                      {person.name}
-                    </h3>
-                  </div>
-                  <p
-                    className="font-label text-label-mono uppercase text-on-surface-muted outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                    data-reveal="up"
-                    style={sd(220)}
-                  >
-                    {person.role}
-                  </p>
-                </div>
-              </article>
             ))}
           </div>
         </div>
