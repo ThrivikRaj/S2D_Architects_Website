@@ -636,10 +636,10 @@ export default function HomePage() {
                   <div className="flex flex-col gap-gutter-xs" data-reveal="up" style={st(2)}>
                     <span className="font-label text-label-mono uppercase text-on-surface-muted">Telephone</span>
                     <a
-                      href="tel:+918702440192"
+                      href="tel:+919704562194"
                       className="m-ul self-start font-body text-body-md text-on-surface-elevated tabular-nums outline-none focus-visible:ring-2 focus-visible:ring-primary"
                     >
-                      +91 870 244 0192
+                      +919704562194
                     </a>
                   </div>
 

@@ -1,7 +1,7 @@
 export default function WhatsAppFloat() {
   return (
     <a
-      href="https://wa.me/918702440192?text=Hello%20S2D%20Architects%2C%20I%20would%20like%20to%20discuss%20a%20project."
+      href="https://wa.me/919704562194?text=Hello%20S2D%20Architects%2C%20I%20would%20like%20to%20discuss%20a%20project."
       target="_blank"
       rel="noopener"
       aria-label="Chat with S2D Architects on WhatsApp"
